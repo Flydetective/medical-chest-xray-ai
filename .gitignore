@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Project Data (Too large for GitHub)
+data/
+checkpoints/
+
+# Results & Artifacts
+results/
+mlruns/
+mlflow.db
+*.png
+*.jpg
+*.log
+
+# Reports (Optional - keep MD, ignore generated HTML)
+FINAL_PROJECT_REPORT.html
